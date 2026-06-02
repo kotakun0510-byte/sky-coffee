@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sky Coffee</title>
+    <meta name="description" content="Sky Coffeeの公式サイト">
+
+    <link rel="stylesheet" href="css/destyle.css">
+    <link rel="stylesheet" href="style.css">
+  </head>
+
+  <body>
+    <header>
+        <h1>
+          <img src="images/logo.png" alt="Sky Coffee">
+        </h1>
+    </header>
+
+    <main>
+      <section class="mainvisual">
+        <picture>
+          <source srcset="images/sp_main-visual.jpg" media="(max-width: 768px)">
+          <img src="images/pc_main-visual.jpg" alt="コーヒーのメインビジュアル">
+        </picture>
+      </section>
+      
+      <nav class="nav">
+        <ul>
+          <li><a href="#">menu</a></li>
+          <li><a href="#blog">blog</a></li>
+          <li><a href="#">access</a></li>
+        </ul>
+      </nav>
+
+      <section class="concept">
+        <div class="image">
+          <img src="images/concept.jpg" alt="コーヒー">
+        </div>
+
+        <div class="text">
+          <p>Concept</p>
+          <h2>心静かにコーヒを</h2>
+          <p>
+            立ち止まって、<br>
+            空の青さを眺めて、<br>
+            一息つきましょう
+          </p>
+        </div>
+      </section>
+
+      <section id="blog" class="blog">
+        <h2>blog</h2>
+        <p>ブログ</p>
+
+        <div class="blog-list">
+
+          <div class="blog-item">
+            <img src="images/thumbnail01.jpg" alt="コーヒーカー始めました">
+            <p>コーヒーカー始めました。</p>
+            <span>2030.08.08</span>
+          </div>
+
+          <div class="blog-item">
+            <img src="images/thumbnail02.jpg" alt="濃厚ミルクなミルク">
+            <p>濃厚クリーミーなミルクをどうぞ</p>
+            <span>2030.08.05</span>
+          </div>
+
+          <div class="blog-item">
+            <img src="images/thumbnail03.jpg" alt="Sky Coffeeのオリジナル曲完成">
+            <p>Sky Coffeeのオリジナル曲が完成! 無料ダウン<br>ロード可能です。</p>
+            <span>2030.08.02</span>
+          </div>
+
+          <div class="blog-item">
+            <img src="images/thumbnail04.jpg" alt="ハイキング用のコーヒーを販売">
+            <p>ハイキング用のコーヒーを販売中です。</p>
+            <span>2030.07.28</span>
+          </div>
+
+          <div class="blog-item">
+            <img src="images/thumbnail05.jpg" alt="ショップの壁を塗ってみた">
+            <p>ショップの壁を塗ってみました。</p>
+            <span>2030.07.27</span>
+          </div>
+
+          <div class="blog-item">
+            <img src="images/thumbnail06.jpg" alt="ブログはじめました">
+            <p>ブログはじめました。</p>
+            <span>2030.07.26</span>
+          </div>
+        </div>
+
+        <div class="blog-button">
+          <a href="#">
+            ブログ一覧
+            <img src="images/icon_arrow-right.png" alt="右矢印">
+          </a>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <img src="images/logo-white.png" alt="Sky Coffee">
+        <p class="footer-copy">&copySky Coffee</p>
+      </footer>
+      
+    </main>
+
+    <button class="scroll-top" id="scrollTop" aria-label="トップへ戻る"></button>
+
+    <script>
+      const btn = document.getElementById('scrollTop');
+      window.addEventListener('scroll', () => {
+        btn.classList.toggle('is-visible', window.scrollY > 300);
+      });
+      btn.addEventListener('click', () => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+    </script>
+  </body>
+</html>
